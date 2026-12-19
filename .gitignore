@@ -1,15 +1,123 @@
+# ================================
+# Core Laravel & Packages
+# ================================
+/vendor
 /node_modules
+
+# ================================
+# JS & Frontend Build Artifacts
+# ================================
+# JS & Frontend Build Artifacts
 /public/hot
 /public/storage
+/public/build
+/public/dist
+
+/public/css/*.css
+/public/css/*.css.map
+/public/js/*.js
+/public/js/*.js.map
+/public/*.js
+
+!/public/js/.gitkeep
+!/public/js/org-participant.js
+!/public/js/*.txt
+!/public/css/.gitkeep
+!/public/css/prototyepv2.css
+
+/public/mix-manifest.json
+*.map
+
+# ================================
+# Storage (Keep structure, ignore content)
+# ================================
+/storage/*
+!/storage/app
+!/storage/framework
+!/storage/logs
+!/storage/.gitignore
+
+/storage/app/*
+!/storage/app/.gitkeep
+!/storage/app/public
+
+/storage/app/public/*
+!/storage/app/public/.gitkeep
+
+/storage/framework/*
+!/storage/framework/.gitkeep
+!/storage/framework/cache
+!/storage/framework/sessions
+!/storage/framework/views
+
+/storage/logs/*
+!/storage/logs/.gitkeep
+
+/storage/debugbar/*
+!/storage/debugbar/.gitkeep
+
 /storage/*.key
-/vendor
+
+# ================================
+# Bootstrap Cache
+# ================================
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+
+# ================================
+# Custom Uploads & Media Assets
+# ================================
+/public/temp/*
+!/public/temp/.gitkeep
+/public/company/*
+!/public/company/.gitkeep
+/public/uploads/*
+!/public/uploads/.gitkeep
+/public/files/*
+!/public/files/.gitkeep
+/public/attachments/*
+!/public/attachments/.gitkeep
+
+# ================================
+# Environment, Archives & SQL Dumps
+# ================================
 .env
-.env.backup
-.phpunit.result.cache
-docker-compose.override.yml
-Homestead.json
-Homestead.yaml
+.env.*
+!.env.example
+
+*.zip
+*.tar.gz
+*.7z
+*.rar
+*.dmg
+*.iso
+*.sql
+*.sqlite
+
+# ================================
+# Logs, Debug, & OS Files
+# ================================
 npm-debug.log
 yarn-error.log
-/.idea
-/.vscode
+/.phpunit.result.cache
+.DS_Store
+Thumbs.db
+.idea
+.vscode
+# ================================
+# Testing / Local files
+# ================================
+Homestead.json
+Homestead.yaml
+
+# ================================
+# Misc & Security Tools
+# ================================
+CHANGELOG-analisa-trend-produk.md
+test-pharmacy-chart.html
+test-endpoint.php
+
+# ================================
+# Security / Tools
+# ================================
+.github/instructions/snyk_rules.instructions.md
