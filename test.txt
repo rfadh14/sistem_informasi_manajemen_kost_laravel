@@ -1,1 +1,7 @@
 Ini test github
+
+C:\xampp\htodcs\ci-inventory\.php
+C:\xampp\htodcs\laravel-inventory\.php
+
+
+http://localhost/ci-inventory
